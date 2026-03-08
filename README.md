@@ -99,4 +99,3 @@ print("Top Predictors:", top_features.tolist())
 
 ```
 
-This ensures the model remains a "gray-box" rather than a "black-box," allowing for chemical validation of the results.
